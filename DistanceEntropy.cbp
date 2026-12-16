@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+  <FileVersion major="1" minor="6" />
+  <Project>
+    <Option title="Symbol Elimination Archiver (Mode 20)" />
+    <Option compiler="gcc" />
+    <Option default_target="Release" />
+    <Build>
+      <Target title="Release">
+        <Option output="bin/Release/DistanceEntropy" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Release/" />
+        <Option type="1" />
+        <Option compiler="gcc" />
+        <Compiler>
+          <Add option="-O3" />
+          <Add option="-DNDEBUG" />
+        </Compiler>
+      </Target>
+      <Target title="Debug">
+        <Option output="bin/Debug/DistanceEntropy" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Debug/" />
+        <Option type="1" />
+        <Option compiler="gcc" />
+        <Compiler>
+          <Add option="-g" />
+          <Add option="-Og" />
+        </Compiler>
+      </Target>
+    </Build>
+    <Compiler>
+      <Add option="-std=c++17" />
+      <Add directory="." />
+    </Compiler>
+    <Unit filename="space_entropy.cpp">
+      <Option compilerVar="CPP" />
+    </Unit>
+    <Unit filename="libsais/libsais.c">
+      <Option compilerVar="CC" />
+    </Unit>
+    <Unit filename="libsais/libsais.h" />
+    <Extensions />
+  </Project>
+</CodeBlocks_project_file>
